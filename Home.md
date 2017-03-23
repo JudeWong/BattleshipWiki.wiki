@@ -3,6 +3,10 @@
 Hii Puong Hock
 ![](wiki/Jellyfish.jpg)
 
+Jude Wong
+
+Yi Cheng
+
 ***
 
 # **2) Overview of the gameplay**
