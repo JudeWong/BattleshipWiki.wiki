@@ -2,20 +2,20 @@
 
 ***
 
-**# 2) Overview of the gameplay**
+# ** 2) Overview of the gameplay**
 
 ***
 
-**# 3) Game screens and flow.**
+# ** 3) Game screens and flow.**
 
 ***
 
-**# 4) User Interface**
+# ** 4) User Interface**
 
 ***
 
-**# 5) Gameplay**
+# ** 5) Gameplay**
 
 ***
 
-**# 6) Assets**
+# ** 6) Assets**
