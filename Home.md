@@ -1,5 +1,11 @@
 # **1) Team and Title Details**
 
+Hii Puong Hock
+
+Jude Wong
+
+Yi Cheng
+
 ***
 
 # **2) Overview of the gameplay**
