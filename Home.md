@@ -12,8 +12,7 @@ Yi Cheng
 
 # **2) Overview of the gameplay**
 
-Battleship is a multiplayer game with only two players. This game is played on paper or board with 10 X 10 grids on which the players' fleets of ships are marked. The locations of the fleet are concealed from the other player. The rule is two players can turn to "shots" at the other player's ships alternately, and the objective of the game is to destroy the opposing player's fleet.
-
+Battleship is a multiplayer game with only two players. This game is played on paper or board with 10 X 10 grids on which the players' fleets of ships are marked. The locations of the fleet are concealed from the other player. The rule is two players can turn to "shots" at the other player's ships alternately, and the objective of the game is to destroy the opposing player's fleet. Visual style is the 10 X 10 grids board. Audio style will be like real battleship's shooting explosive sound.
 ***
 
 # **3) Game screens and flow.**
