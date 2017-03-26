@@ -17,6 +17,7 @@ Battleship is a multiplayer game with only two players. This game is played on p
 
 # **3) Game screens and flow.**
 
+![](wiki/gameboard.png)
 ***
 
 # **4) User Interface**
