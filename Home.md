@@ -29,7 +29,7 @@ Game Flow Diagram
 # **4) User Interface**
 Figure1
 
-![](wiki/1.jpg)
+![](wiki/1.jpg?style=centerme)
 
 ***
 # **5) Gameplay**
