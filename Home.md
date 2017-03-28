@@ -29,8 +29,9 @@ Game Flow Diagram
 # **4) User Interface**
 
 <img src="wiki/1.jpg" align="middle">
-<br />Figure1: Prepare two 10*10 grid papers which are representing 
-
+<br />Figure1: Prepare two 10*10 grid papers which are representing myships and enemyships
+<img src="wiki/2.jpg" align="middle">
+<br />Figure2: Prepare two 10*10 grid papers which are representing myships and enemyships
 ***
 # **5) Gameplay**
 
