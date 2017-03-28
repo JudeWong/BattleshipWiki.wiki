@@ -29,16 +29,22 @@ Game Flow Diagram
 # **4) User Interface**
 
 <img src="wiki/1.jpg" align="middle">
-<br />Figure1: Prepare two 10*10 grid papers which are representing myships and enemyships
+<br />Figure1: Prepare two 10*10 grid papers which are representing myships and enemyships.
+
 <img src="wiki/2.jpg" align="middle">
 <br />Figure2: Draw out 5 ships(5, 4, 3, 3, 2 column) on both. Each ship can't overlap.
+
 <img src="wiki/3.jpg" align="middle">
 <br />Figure3: First of all, myships will attack enemyships by calling a number. For example F-9. then mark X on enemyships grid.<br />
+
 <img src="wiki/4.jpg" align="middle">
 <br />Figure4: Same as figure 4. Now is the turn of enemyships. Enemyships calling a number which is F-10, then mark X on myships grid. <br />
+
 <img src="wiki/5.jpg" align="middle">
 <br />Figure4: Now is the turn of myships. Myships calling a number which is F-10 again. So enemyships mark X on its grid. We can see that one of ship is sunk. The first person sunk all of enemyships is winner. <br />
+
 ***
+
 # **5) Gameplay**
 
 ***
