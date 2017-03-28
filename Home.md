@@ -28,6 +28,10 @@ Game Flow Diagram
 
 # **4) User Interface**
 
+***
+
+# **5) Gameplay**
+
 <img src="wiki/1.jpg" align="middle">
 <br />Figure1: Prepare two 10*10 grid papers which are representing myships and enemyships.
 
@@ -42,10 +46,6 @@ Game Flow Diagram
 
 <img src="wiki/5.jpg" align="middle">
 <br />Figure4: Now is the turn of myships. Myships calling a number which is F-10 again. So enemyships mark X on its grid. We can see that one of ship is sunk. The first person sunk all of enemyships is winner. <br />
-
-***
-
-# **5) Gameplay**
 
 ***
 
