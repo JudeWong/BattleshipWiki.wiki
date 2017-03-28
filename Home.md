@@ -34,6 +34,10 @@ Game Flow Diagram
 <br /> Figure2: 5 ships on both players <br />
 ![](wiki/3.jpg)
 <br /> Figure3: Player myships attack enemyships on grib F-9. <br />
+![](wiki/4.jpg)
+<br /> Figure4: Player enemyships attack myships on grib F-10. <br />
+![](wiki/5.jpg)
+<br /> Figure5: Player myships attack enemyships on grib F-10. One ship of enemyships is sunk. <br />
 
 ***
 
