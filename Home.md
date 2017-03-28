@@ -27,9 +27,9 @@ Game Flow Diagram
 ***
 
 # **4) User Interface**
-Figure1
 
-.center![](wiki/1.jpg)
+![](wiki/1.jpg)
+Figure1: Prepare two 10*10 grid papers which are representing 
 
 ***
 # **5) Gameplay**
