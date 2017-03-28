@@ -28,7 +28,7 @@ Game Flow Diagram
 
 # **4) User Interface**
 
-<p align = "center">![](wiki/1.jpg)</p>
+<img src="wiki/1.jpg"/>
 <br />Figure1: Prepare two 10*10 grid papers which are representing 
 
 ***
