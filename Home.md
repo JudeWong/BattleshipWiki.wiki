@@ -28,6 +28,13 @@ Game Flow Diagram
 
 # **4) User Interface**
 
+![](wiki/1.jpg)
+<br /> Figure1: Player myships and enemyships. <br />
+![](wiki/2.jpg)
+<br /> Figure2: 5 ships on both players <br />
+![](wiki/3.jpg)
+<br /> Figure3: Player myships attack enemyships on grib F-9. <br />
+
 ***
 
 # **5) Gameplay**
