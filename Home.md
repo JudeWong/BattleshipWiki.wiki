@@ -31,9 +31,11 @@ Game Flow Diagram
 <img src="wiki/1.jpg" align="middle">
 <br />Figure1: Prepare two 10*10 grid papers which are representing myships and enemyships
 <img src="wiki/2.jpg" align="middle">
-<br />Figure2: Draw out 5 ships(5, 4, 3, 3, 2 column) on both.
+<br />Figure2: Draw out 5 ships(5, 4, 3, 3, 2 column) on both. Each ship can't overlap.
 <img src="wiki/3.jpg" align="middle">
-<br />Figure2: Draw out 5 ships(5, 4, 3, 3, 2 column) on both.
+<br />Figure2: First of all, myships will attack enemyships by calling a number. For example F-9. then mark X on enemyships grib.
+<img src="wiki/4.jpg" align="middle">
+<br />Figure2: First of all, myships will attack enemyships by calling a number. For example F-9. then mark X on enemyships grib.
 ***
 # **5) Gameplay**
 
