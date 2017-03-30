@@ -68,3 +68,8 @@ Game Flow Diagram
 <br />Figure 2: On of the battleship is sinking. <br />
 
 <audio src="wiki/BattleShip - Firing Sound.mp3" controls preload></audio>
+
+<audio controls preload> 
+    <source src="audio.mp3"></source> 
+    <source src="audio.ogg"></source> 
+</audio>
