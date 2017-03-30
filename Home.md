@@ -61,3 +61,5 @@ Game Flow Diagram
 ***
 
 # **6) Assets**
+<img src="wiki/Battleship1.png" align="middle">
+<img src="wiki/Battleship2.jpg" align="middle">
