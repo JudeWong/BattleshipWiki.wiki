@@ -62,7 +62,9 @@ Game Flow Diagram
 
 # **6) Assets**
 <img src="wiki/Battleship1.png" align="middle">
-<br>
+<br />Figure 1: The battleship is attacking. <br />
+
 <img src="wiki/Battleship2.jpg" align="middle">
+<br />Figure 2: On of the battleship is sinking. <br />
 
 <audio src="wiki/BattleShip - Firing Sound.mp3" controls preload></audio>
